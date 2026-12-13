@@ -26,7 +26,7 @@ def get_all_rates(from_curr):
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
-    bot.reply_to(message, "Привет! Чтобы посчитать валюту, введите сообщение по такому примеру: 100 usd rub.")
+    bot.reply_to(message, "Привет! Чтобы посчитать валюту, введите сообщение по такому примеру: 100 usd rub. Или: 100 usd")
 
 
 @bot.message_handler(commands=['usd'])
